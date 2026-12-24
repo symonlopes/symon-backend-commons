@@ -6,6 +6,7 @@
     "exports": {
         "./auth": "./src/auth/index.js",
         "./database": "./src/database/index.js",
+        "./email": "./src/email/index.js",
         "./errors": "./src/errors/index.js",
         "./migrations": "./src/migrations/index.js",
         "./oauth": "./src/oauth/index.js",
