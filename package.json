@@ -1,0 +1,30 @@
+{
+    "name": "symon-backend-commons",
+    "version": "1.0.0",
+    "description": "Módulos compartilhados de backend (Node.js ESM)",
+    "type": "module",
+    "exports": {
+        "./auth": "./src/auth/index.js",
+        "./database": "./src/database/index.js",
+        "./errors": "./src/errors/index.js",
+        "./migrations": "./src/migrations/index.js",
+        "./oauth": "./src/oauth/index.js",
+        "./rate-limit": "./src/rate-limit/index.js",
+        "./redis": "./src/redis/index.js"
+    },
+    "engines": {
+        "node": ">=20.19"
+    },
+    "peerDependencies": {
+        "mongodb": ">=6.0.0",
+        "redis": ">=4.0.0"
+    },
+    "peerDependenciesMeta": {
+        "mongodb": {
+            "optional": true
+        },
+        "redis": {
+            "optional": true
+        }
+    }
+}
